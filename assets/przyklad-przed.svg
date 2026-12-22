@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Przykładowa grafika: wnętrze przed pracami">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8d6d1"/><stop offset="1" stop-color="#c2c0ba"/></linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9c968d"/><stop offset="1" stop-color="#827c74"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#w)"/>
+  <path d="M0 320 800 320 800 450 0 450Z" fill="url(#f)"/>
+  <path d="M0 320 800 320" stroke="#6f6a62" stroke-width="3"/>
+  <path d="M120 70 120 320 M680 70 680 320" stroke="#b0aea8" stroke-width="2"/>
+  <rect x="175" y="110" width="150" height="150" rx="4" fill="#aab6bb" stroke="#7d888d" stroke-width="6"/>
+  <path d="M250 110 250 260 M175 185 325 185" stroke="#7d888d" stroke-width="5"/>
+  <path d="M210 150 230 175 M290 220 305 205" stroke="#e2e4e2" stroke-width="2" opacity=".7"/>
+  <rect x="510" y="250" width="125" height="70" rx="3" fill="#8d8880" stroke="#706b63" stroke-width="3"/>
+  <path d="M520 280 625 280" stroke="#706b63" stroke-width="2"/>
+  <path d="M380 90 388 150 378 205" stroke="#a49f96" stroke-width="3" fill="none" opacity=".8"/>
+  <text x="40" y="405" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#4d4a45" opacity=".72">PRZED</text>
+  <text x="760" y="425" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#4d4a45" opacity=".7">przykładowa grafika, podmień na zdjęcie</text>
+</svg>

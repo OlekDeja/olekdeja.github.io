@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Przykładowa grafika: wykończone wnętrze po pracach">
+  <defs>
+    <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#faf5ed"/><stop offset="1" stop-color="#ede4d6"/></linearGradient>
+    <linearGradient id="f2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c89b6e"/><stop offset="1" stop-color="#a97b51"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#w2)"/>
+  <path d="M0 320 800 320 800 450 0 450Z" fill="url(#f2)"/>
+  <g stroke="#966c46" stroke-width="1.5" opacity=".55">
+    <path d="M0 355 800 355 M0 395 800 395 M0 430 800 430"/>
+    <path d="M140 320 100 450 M320 320 310 450 M500 320 515 450 M680 320 720 450"/>
+  </g>
+  <path d="M0 320 800 320" stroke="#8d633f" stroke-width="3"/>
+  <rect x="175" y="105" width="150" height="155" rx="5" fill="#cfe1e6" stroke="#7b5c42" stroke-width="7"/>
+  <path d="M250 105 250 260 M175 182 325 182" stroke="#7b5c42" stroke-width="5"/>
+  <rect x="155" y="268" width="195" height="52" rx="6" fill="#e7ddcf" stroke="#b59a7a" stroke-width="2"/>
+  <rect x="490" y="248" width="165" height="72" rx="10" fill="#d8c3a5" stroke="#9e7b58" stroke-width="3"/>
+  <circle cx="660" cy="150" r="26" fill="#f5e5c4" stroke="#b98b57" stroke-width="3"/>
+  <path d="M660 0 660 124" stroke="#b98b57" stroke-width="3"/>
+  <path d="M110 320 110 245 M110 245 C70 225 78 178 110 175 C142 178 150 225 110 245Z" fill="#6f9365" stroke="#4f7047" stroke-width="2"/>
+  <rect x="82" y="300" width="56" height="20" rx="4" fill="#b87c52"/>
+  <text x="40" y="405" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#fff" opacity=".9">PO</text>
+  <text x="760" y="425" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#fff" opacity=".85">przykładowa grafika, podmień na zdjęcie</text>
+</svg>
